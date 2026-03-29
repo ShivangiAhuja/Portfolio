@@ -1,0 +1,10 @@
+﻿
+C:\Users\Shivangi Ahuja\Desktop\portfolio\src\components\hero.tsx
+  4:22  warning  'Download' is defined but never used  @typescript-eslint/no-unused-vars
+  6:10  warning  'cn' is defined but never used        @typescript-eslint/no-unused-vars
+
+C:\Users\Shivangi Ahuja\Desktop\portfolio\src\components\skills.tsx
+  69:46  warning  'i' is defined but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 3 problems (0 errors, 3 warnings)
+
